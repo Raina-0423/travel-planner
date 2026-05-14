@@ -1,0 +1,18 @@
+{
+  "name": "行迹 · 国内旅游规划",
+  "short_name": "行迹",
+  "description": "AI 智能规划国内旅行行程",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#18a689",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

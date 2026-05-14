@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="icon-grad" x1="24" y1="84" x2="104" y2="44" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#18a689"/>
+      <stop offset="0.55" stop-color="#2ec4e0"/>
+      <stop offset="1" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="#ffffff"/>
+  <path
+    d="M34 78 Q52 42 64 48 Q76 42 94 78"
+    stroke="url(#icon-grad)"
+    stroke-width="10"
+    stroke-linecap="round"
+    fill="none"
+  />
+  <circle cx="34" cy="78" r="9" fill="#18a689"/>
+  <circle cx="64" cy="48" r="10" fill="#2ec4e0"/>
+  <circle cx="94" cy="78" r="9" fill="#38bdf8"/>
+  <circle cx="34" cy="78" r="3.5" fill="#ffffff"/>
+  <circle cx="64" cy="48" r="4" fill="#ffffff"/>
+  <circle cx="94" cy="78" r="3.5" fill="#ffffff"/>
+</svg>

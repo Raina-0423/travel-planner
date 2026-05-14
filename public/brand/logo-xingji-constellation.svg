@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" aria-hidden="true">
+  <defs>
+    <linearGradient id="xj-x3" x1="32" y1="88" x2="96" y2="40" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#18a689"/>
+      <stop offset="1" stop-color="#38bdf8"/>
+    </linearGradient>
+    <linearGradient id="xj-x3b" x1="64" y1="36" x2="64" y2="76" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2ec4e0"/>
+      <stop offset="1" stop-color="#18a689"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="30" fill="#f0fdf9"/>
+  <circle cx="38" cy="44" r="3.5" fill="#2ec4e0" opacity="0.9"/>
+  <circle cx="64" cy="32" r="4" fill="#38bdf8"/>
+  <circle cx="90" cy="46" r="3" fill="#18a689" opacity="0.85"/>
+  <circle cx="72" cy="82" r="3.2" fill="#2ec4e0"/>
+  <path
+    d="M38 44 Q52 38 64 32 Q78 34 90 46 Q88 62 72 82 Q52 90 38 44"
+    stroke="url(#xj-x3)"
+    stroke-width="2.5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+    fill="none"
+    opacity="0.45"
+  />
+  <path fill="url(#xj-x3b)" d="M64 48 L69 58 L80 59 L71 66 L74 77 L64 71 L54 77 L57 66 L48 59 L59 58 Z"/>
+</svg>
