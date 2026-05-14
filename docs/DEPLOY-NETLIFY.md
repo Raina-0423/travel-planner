@@ -67,7 +67,15 @@
 
 ---
 
-## 七、更新线上版本
+## 七、构建失败：Exposed secrets / `DEEPSEEK_API_BASE`
+
+若日志提示仓库中存在 **exposed secrets** 并指向 **`DEEPSEEK_API_BASE`**：多为 **`.env.example`** 里曾有过 `DEEPSEEK_API_BASE=https://...` 被误扫。请 **拉取最新代码** 后重推；或在 Netlify 报错页 **Review exposed secrets** 按提示处理。
+
+**Netlify 环境变量**里：**可删除 `DEEPSEEK_API_BASE` 这一项**（不配置），应用会使用 `lib/deepseek.ts` 中的默认官方 API 地址。
+
+---
+
+## 八、更新线上版本
 
 ```bash
 git add .
@@ -79,7 +87,7 @@ Netlify 会对默认生产分支自动拉取并重新构建（视你连接的 br
 
 ---
 
-## 八、本地用 Netlify CLI 预览（可选）
+## 九、本地用 Netlify CLI 预览（可选）
 
 ```bash
 npm install -g netlify-cli
