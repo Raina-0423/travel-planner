@@ -104,11 +104,12 @@ public/
 
 ---
 
-## 部署提示（Vercel）
+## 部署提示
 
-分步说明（含仅能由你本人操作的清单）见 **[docs/DEPLOY-VERCEL.md](./docs/DEPLOY-VERCEL.md)**。
+- **Vercel**：分步说明见 [docs/DEPLOY-VERCEL.md](./docs/DEPLOY-VERCEL.md)。  
+- **Netlify**：分步说明见 [docs/DEPLOY-NETLIFY.md](./docs/DEPLOY-NETLIFY.md)（仓库已含 `netlify.toml` + `@netlify/plugin-nextjs`）。
 
-概要：代码进 GitHub → Vercel Import → 配置环境变量 → 高德控制台放行线上域名 → Deploy。
+概要：代码在 GitHub → 在平台 Import → 配置环境变量 → 高德放行线上域名 → 部署。Netlify 免费档对超长 AI 请求可能超时，文档中有说明。
 
 ---
 
