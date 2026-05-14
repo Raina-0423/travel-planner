@@ -117,7 +117,7 @@ AMAP_WEB_SECRET=            # 可选签名密钥
 NEXT_PUBLIC_AMAP_JS_KEY=    # 浏览器：地图渲染 + AutoComplete
 NEXT_PUBLIC_AMAP_JS_SECURITY= # JS 安全密钥
 DEEPSEEK_API_KEY=           # sk- 开头
-DEEPSEEK_API_BASE=https://api.deepseek.com
+# DEEPSEEK_API_BASE 一般留空；需自定义时再填（默认见 lib/deepseek.ts）
 UNSPLASH_ACCESS_KEY=        # 留空，未启用
 ```
 
